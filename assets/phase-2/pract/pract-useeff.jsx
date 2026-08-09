@@ -10,7 +10,7 @@ function PractUseEff () {
 
 
 
-    const heroNames = useRef(null) ;
+    const heroNames = useRef(null) ;    
 
     useEffect(() => {
         localStorage.setItem('hero' , JSON.stringify(herosList))

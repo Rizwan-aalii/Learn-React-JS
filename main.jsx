@@ -1,10 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import PractUseEff from './assets/phase-2/pract/pract-useeff.jsx'
 
+import ApiTestUser from './assets/phase-2/pract/ApiTestUser.jsx';
 
 createRoot(document.getElementById('root')).render(
 
-    <PractUseEff />
+    <ApiTestUser  />
 )
