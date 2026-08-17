@@ -2,9 +2,10 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-import ApiTestUser from './assets/phase-2/pract/ApiTestUser.jsx';
+
+import Contextdata from './assets/phase-4/context.jsx';
 
 createRoot(document.getElementById('root')).render(
 
-    <ApiTestUser  />
+    <Contextdata  />
 )
